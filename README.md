@@ -96,7 +96,7 @@ Job seekers often maintain one generic resume and send it everywhere. Ceev solve
 
 ## Architecture
 
-![Ceev Diagram](ceev-github-upload/src/assets%2Fimages/Ceev-Diagram.png)
+![Ceev Diagram](src/assets%2Fimages/Ceev-Diagram.png)
 
 ### Design Principles
 - **Serverless and event-driven**: no servers to manage; compute runs only when needed.
